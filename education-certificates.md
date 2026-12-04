@@ -11,3 +11,7 @@
 ## 3. Сертификат Odin:
 
 ![title1](img/cert1c-karaoka.jpeg)
+
+## 4. Удостоверение Odin ai4business:
+
+![title1](img/karaoka_odin.jpg)
